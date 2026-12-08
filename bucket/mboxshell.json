@@ -1,16 +1,16 @@
 {
-    "version": "1.4.2",
+    "version": "1.5.0",
     "description": "Fast terminal viewer for MBOX files of any size",
     "homepage": "https://github.com/dcarrero/mboxshell",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dcarrero/mboxshell/releases/download/v1.4.2/mboxshell-windows-x86_64.exe#/mboxshell.exe",
-            "hash": "05f897043ceff8c28823d520bd7fb2cf32d9e780bdfe90410fdd25a76d89d3b7"
+            "url": "https://github.com/dcarrero/mboxshell/releases/download/v1.5.0/mboxshell-windows-x86_64.exe#/mboxshell.exe",
+            "hash": "560e0afa5c3b68cc1d1dc8a46a5bd1ccdaa55d86ddb2a2fba291c36d7d3fca4a"
         },
         "arm64": {
-            "url": "https://github.com/dcarrero/mboxshell/releases/download/v1.4.2/mboxshell-windows-arm64.exe#/mboxshell.exe",
-            "hash": "df130c2090d64fdfc27ddef71b2dd42b07fa6fb4773cf2f1b2ccf7990823670d"
+            "url": "https://github.com/dcarrero/mboxshell/releases/download/v1.5.0/mboxshell-windows-arm64.exe#/mboxshell.exe",
+            "hash": "2db9accbba640654d032b28240af17eaf3274d44e832c4a83177445a1e513261"
         }
     },
     "bin": "mboxshell.exe",
